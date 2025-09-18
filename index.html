@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iujo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #2c3e50, #1a1a2e);
+            color: white;
+            position: relative;
+            height: 150px;
+        }
+        
+        .header-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 3px solid #00b4d8;
+        }
+        
+        .header-title {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            color: #fff;
+        }
+        
+        .header-logo {
+            width: 300px;
+            height: 300px;
+            object-fit: contain;
+        }
+        
+        .main-content {
+            display: flex;
+            padding: 30px;
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .image-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .image-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 3px solid #00b4d8;
+        }
+        
+        .image-item p {
+            padding: 15px;
+            text-align: center;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        
+        .right-column {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .map-container, .video-container {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .map-container h2, .video-container h2 {
+            background: linear-gradient(135deg, #2c3e50, #1a1a2e);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+        
+        .map-frame {
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+        
+        .video-frame {
+            width: 100%;
+            height: 315px;
+            border: none;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #2c3e50, #1a1a2e);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 30px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            color: #00b4d8;
+        }
+        
+        .footer-section p, .footer-section a {
+            margin-bottom: 10px;
+            color: #ddd;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .footer-section a:hover {
+            color: #00b4d8;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            width: 100%;
+        }
+        
+        @media (max-width: 900px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .header-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="img/1.png" alt="Imagen de IA" class="header-image">
+        <h1 class="header-title">El IUJO "Instituto Universitario Jesus Obrero" </h1>
+        <img src="img/logo.png" alt="Logo" class="header-logo">
+    </header>
+
+    <main class="main-content">
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="img/t1.jpg" alt="Canchas">
+                <p>Canchas Deportivas</p>
+            </div>
+            <div class="image-item">
+                <img src="img/t2.jpg" alt="Canchas">
+                <p>Foto Antigua</p>
+            </div>
+            <div class="image-item">
+                <img src="img/t3.png" alt="Procesamiento de lenguaje natural">
+                <p>Turno Liceo</p>
+            </div>
+            <div class="image-item">
+                <img src="img/t4.jpg" alt="Visión por computadora">
+                <p>Formación Estudiantil</p>
+            </div>
+            <div class="image-item">
+                <img src="img/t5.jpg" alt="Robótica">
+                <p>Perfect</p>
+            </div>
+            <div class="image-item">
+                <img src="img/t6.jpg" alt="Ética en IA">
+                <p>Turno Universitarios</p>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="map-container">
+                <h2>Mapa del Iujo</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3922.8721679423365!2d-66.9396879259159!3d10.510733364040227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c2a5ff6246f083f%3A0x295392bbd82587cd!2sIUJO%20Caracas%20-%20Instituto%20Universitario%20%22Jes%C3%BAs%20Obrero%22%20-%20Sede%3A%20Caracas!5e0!3m2!1ses!2sve!4v1758166219037!5m2!1ses!2sve"  class="map-frame" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            
+            <div class="video-container">
+                <h2>El Futuro de la Inteligencia Artificial</h2>
+                <iframe class="video-frame" src="https://www.youtube.com/embed/2uFNmM8NrZQ?si=KlEOa2MPRj3L4PvM&amp;start=15" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>Soy un estudiante que intenta aprende programacion desde cero poniendole empeño cada dia que pasa .</p>
+
+            </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 Iujo. Alberth Uranga.</p>
+        </div>
+    </footer>
+</body>
+</html>
